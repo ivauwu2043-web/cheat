@@ -8,11 +8,8 @@
 		"Me!"
 	],
 	"license": "CC0-1.0",
-	"environment": "*",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"com.example.ExampleMod"
-		],
 		"client": [
 			"com.example.cheat.CheatClient"
 		]
